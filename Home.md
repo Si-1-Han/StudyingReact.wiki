@@ -1,1 +1,1 @@
-Welcome to the StudyingReact wiki!
+[한입 크기로 잘라먹는 리액트] 를 공부하며 기록하는 위키입니다~!
